@@ -12,6 +12,8 @@ Versions 0.2.0 to 0.5.0, which only changed the documentation and the wording of
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-31
+
 ### Changed
 
 - **Breaking:** require Node.js 20.19 or later
@@ -36,6 +38,7 @@ Versions 0.2.0 to 0.5.0, which only changed the documentation and the wording of
 
 - get the date of the latest commit of a file with `commitDate()`, and forget the dates with `clearCache()`
 
-[unreleased]: https://github.com/ulfschneider/cached-commit-date/compare/e2e5601...HEAD
+[unreleased]: https://github.com/ulfschneider/cached-commit-date/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ulfschneider/cached-commit-date/compare/e2e5601...v1.0.0
 [0.5.1]: https://github.com/ulfschneider/cached-commit-date/compare/af1b6f0...e2e5601
 [0.1.0]: https://github.com/ulfschneider/cached-commit-date/commits/73a4398

@@ -1,6 +1,6 @@
 {
   "name": "cached-commit-date",
-  "version": "0.5.1",
+  "version": "1.0.0",
   "description": "Get the dates of the latest git commits of your files, with a single call of git for all files",
   "main": "index.mjs",
   "type": "module",
