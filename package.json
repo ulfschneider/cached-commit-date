@@ -1,28 +1,33 @@
 {
   "name": "cached-commit-date",
   "version": "0.5.1",
-  "description": "Get the last commit date from a given file path and cache the date",
-  "main": "index.js",
-  "keywords": [
-    "git",
-    "commit",
-    "path"
-  ],
+  "description": "Get the dates of the latest git commits of your files, with a single call of git for all files",
+  "main": "index.mjs",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/index.test.mjs release/release.test.mjs",
+    "release": "node release/release.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ulfschneider/cached-commit-date.git"
   },
+  "keywords": [
+    "git",
+    "commit",
+    "date",
+    "last-modified",
+    "path",
+    "11ty",
+    "eleventy"
+  ],
   "author": "Ulf Schneider",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/ulfschneider/cached-commit-date/issues"
+  "engines": {
+    "node": ">=20.19"
   },
-  "homepage": "https://ulf.codes",
-  "dependencies": {
-    "cross-spawn": "^7.0.3",
-    "path": "^0.12.7"
-  }
+  "files": [
+    "index.mjs",
+    "CHANGELOG.md"
+  ]
 }
